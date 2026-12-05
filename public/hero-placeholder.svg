@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="none"/>
+  <g fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="2">
+    <path d="M150 760 C150 500 180 300 300 300 C420 300 450 500 450 760" />
+    <circle cx="300" cy="190" r="110" />
+  </g>
+  <text x="300" y="790" text-anchor="middle" fill="rgba(255,255,255,0.35)" font-family="monospace" font-size="16">
+    replace with your photo
+  </text>
+</svg>
